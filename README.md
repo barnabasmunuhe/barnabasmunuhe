@@ -53,13 +53,19 @@ A rebase-token implementation integrating Chainlink CCIP for cross-chain token t
 
 - 💻 [Source Code](https://github.com/barnabasmunuhe/ccip-Rebase-Token)
 
-### 5. Account Abstraction
+### 5. Decentralized Raffle Protocol
+
+An ETH-based decentralized raffle system built with Solidity and Foundry, integrating Chainlink VRF v2.5 for verifiable winner selection and Automation-compatible upkeep functions for time-based execution.
+
+- 💻 [Source Code](https://github.com/barnabasmunuhe/Decentralized-Lottery-Contract)
+
+### 6. Account Abstraction
 
 A smart-account implementation exploring ERC-4337 concepts, user-operation validation, signature handling, account execution, and paymaster-based gas abstraction on zkSync Era.
 
 - 💻 [Source Code](https://github.com/barnabasmunuhe/Account-Abstraction)
 
-### 6. Merkle Airdrop
+### 7. Merkle Airdrop
 
 A Merkle-proof-based token distribution system using EIP-712 signatures to verify eligibility and authorize claims while preventing repeated claims.
 
